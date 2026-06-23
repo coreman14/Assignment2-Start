@@ -69,8 +69,6 @@ const styles = StyleSheet.create({
     backgroundColor: '#FFFFFF',
   },
   signupOverlay: {
-    flex: 1,
-    justifyContent: 'flex-end',
     padding: 16,
   },
   signupCard: {
